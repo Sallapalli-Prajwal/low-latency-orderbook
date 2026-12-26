@@ -65,4 +65,4 @@ The display refreshes every 500 ms. Each symbol has its own book and trade tape;
 
 ## License
 
-Use and modify as you like.
+Prajwal Sallapalli
